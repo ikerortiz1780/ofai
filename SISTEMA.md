@@ -1,6 +1,6 @@
 #### COMPOSICIÓ
 
-####COMPONENTS
+##### COMPONENTS
 Els components que formen part del projecte son:
 * **Servidor:** Allotja els serveis del projecte
 * **Docker:** Permet executar i gestionar els serveis en contenidors
