@@ -67,4 +67,3 @@ de quin problema pot estar patint el pacient.
 En conclusió, la finalitat d'OFAI es estudiar com diferents models d'Intel·ligencia Artificial
 poden evolucionar i arribar a convertirse en una eina de professionals de l'oftalmologia.
 
-[OFAI](https://github.com/ikerortiz1780/ofai.git)
