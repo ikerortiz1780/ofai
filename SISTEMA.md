@@ -12,13 +12,21 @@ Els components que formen part del projecte son:
 
 #### ESTRUCTURA
 Com els components del sistema es relacionen entre si,
-* Servidor: Allotja els serveis del projecte i Docker, permet executar-los i gestionar-los.
-* Joomla: S'utilitza per administrar la pàgina web
-* Web Pública: Permet als usuaris fer consultes a  les IA's.
-* Web Privada: Està destinada als professionals.
-* Models IA:  processen les consultes i poden accedir a la base de dades d'expedients per consultar informes, casos i més sobre els pacients.
+* Servidor: Allotja els serveis del projecte i Docker permet executar-los i gestionar-los.
+* Joomla: S'utilitza per administrar i editar la pàgina web
+* Web Pública: Permet als usuaris fer consultes als models d'IA.
+* Web Privada: Està destinada als professionals, que poden consultar els expedients i entrenar als models d'IA.
+* Models IA: processen les consultes i poden accedir als Expedients per consultar informes, casos i més sobre els pacients.
   Aquesta informació els permet generar respostes més adequades.
-  
-* Expedients: La base de dades d'expedients conté informes dels pacients, casos clínics i altra documentació relacionada. Tant els models d'IA com els professionals poden accedir
-  als expedients.
+* Expedients: Conté informes dels pacients, casos clínics i altra documentació relacionada.
+
+#### ENTORN
+El nostre sistema interactua amb diferents persones que l'utilitzen.
+
+Els actors que formen part de l'entorn són:
+
+* Usuaris: Accedeixen a la web pública i fan consultes a l'IA.
+* Professionals: Accedeixen a la web privada i poden consultar l'expedient.
+* Administrador: Gestiona la web pública.
+* Tècnic: S'encarrega de mantenir tot el sistema i el hardware en bon estat i que estigui en funcionament.
 ![ofai](DIAGRAMA.png)pacients
