@@ -2,9 +2,7 @@
 
 #### COMPONENTS
 Els components que formen part del projecte son:
-* **Servidor:** Allotja els serveis del projecte
-* **Docker:** Permet executar i gestionar els serveis en contenidors
-* **Joomla:** Permet gestionar i editar la pàgina web
+
 * **Web Pública:** Permet al usuari fer consultes a l'IA
 * **Web Privada:** Permet als professionals accedir les diferents funcions del sistema
 * **3 Models d'IA:** S'utilitzaran per fer les consultes i s'entrenaran per el projecte. Pero no tenim accés al seu backend (codi font)
