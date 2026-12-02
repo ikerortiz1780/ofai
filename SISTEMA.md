@@ -1,4 +1,4 @@
-#### COMPOSICIÓ
+## COMPOSICIÓ
 
 ##### COMPONENTS
 Els components que formen part del projecte son:
