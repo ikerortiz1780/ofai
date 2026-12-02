@@ -30,4 +30,4 @@ Els actors que formen part de l'entorn són:
 * **Professional:** Accedeix a la web privada i pot consultar l'expedient.
 * **Administrador:** Gestiona la web pública.
 * **Tècnic:** Manté el servidor, el maquinari i el sistema en funcionament.
-![ofai](DIAGRAMA.png)pacients
+![ofai](DIAGRAMA.png)
